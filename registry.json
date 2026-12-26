@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T15:30:52Z",
+  "plugins": [
+    {
+      "id": "atuo.local-text-tools",
+      "version": "1.0.0",
+      "title": "本地文本工具",
+      "summary": "字符统计、空白清理、HTTPS 链接提取、CSV 转 Markdown、行去重排序，全部本地确定性计算零联网。",
+      "author": "xufanyuzhao",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/xufanyuzhao/atuo-plugin-registry",
+      "downloadUrl": "https://raw.githubusercontent.com/xufanyuzhao/atuo-plugin-registry/3e05e02cfc4b3aa27eaad680975108cedb0ea894/packages/atuo.local-text-tools/1.0.0/package.zip",
+      "sha256": "b702fa274d0e3abd4ba7243d9df94447d81a0848afaaa413cc1543b7c13f0b0b",
+      "size": 6548,
+      "minApp": "1.0.0",
+      "permissions": [
+        "text.local.compute"
+      ],
+      "risk": "low",
+      "changelog": "首个声明式 v1 版本：5 个纯本地文本白名单动作，零网络请求。",
+      "publishedAt": "2026-12-26T15:30:52Z"
+    },
+    {
+      "id": "atuo.public-web-reader",
+      "version": "1.0.0",
+      "title": "公开网页读取",
+      "summary": "对用户指定的公开 HTTPS 网页发起限时 GET，限制重定向、响应大小与 MIME，单独展示实际请求域名。",
+      "author": "xufanyuzhao",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/xufanyuzhao/atuo-plugin-registry",
+      "downloadUrl": "https://raw.githubusercontent.com/xufanyuzhao/atuo-plugin-registry/3e05e02cfc4b3aa27eaad680975108cedb0ea894/packages/atuo.public-web-reader/1.0.0/package.zip",
+      "sha256": "802dcc16b2432b0afd65865a621acc44eaa08e3017f8e515f316aecab6583df3",
+      "size": 2367,
+      "minApp": "1.0.0",
+      "permissions": [
+        "network.https.get"
+      ],
+      "risk": "medium",
+      "changelog": "首个声明式 v1 版本：公开 HTTPS 网页限时读取，逐跳校验重定向与公网地址，不是联网搜索。",
+      "publishedAt": "2026-12-26T15:30:52Z"
+    }
+  ]
+}
