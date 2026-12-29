@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T11:57:52.802Z",
+  "generatedAt": "2026-12-29T13:34:11.351Z",
   "plugins": [
     {
       "id": "atuo.deep-research",
@@ -89,15 +89,15 @@
     },
     {
       "id": "atuo.github-connector",
-      "version": "1.0.0",
-      "title": "GitHub 连接器",
+      "version": "1.0.1",
+      "title": "GitHub 连接器（增强版）",
       "summary": "搜索与读取 GitHub 公开仓库、代码、Issue 与 Release，配合创造模式分析项目；私有仓库用用户自己的 Token，写操作必须当次确认。",
       "author": "Atuo Official",
       "license": "MIT",
-      "sourceUrl": "https://github.com/xufanyuzhao/atuo-plugin-registry/tree/e7b622b3dea7c2e6d07a0456773c08a8cfdfce81/packages/atuo.github-connector/1.0.0",
-      "downloadUrl": "https://api.github.com/repos/xufanyuzhao/atuo-plugin-registry/contents/packages/atuo.github-connector/1.0.0/package.atplugin.b64?ref=e7b622b3dea7c2e6d07a0456773c08a8cfdfce81",
-      "sha256": "068762778e2fe595007a2bc17f6647addc7297658a75ef654c245678139874af",
-      "size": 7279,
+      "sourceUrl": "https://github.com/xufanyuzhao/atuo-plugin-registry/tree/e7b622b3dea7c2e6d07a0456773c08a8cfdfce81/packages/atuo.github-connector/1.0.1",
+      "downloadUrl": "https://api.github.com/repos/xufanyuzhao/atuo-plugin-registry/contents/packages/atuo.github-connector/1.0.1/package.atplugin.b64?ref=e7b622b3dea7c2e6d07a0456773c08a8cfdfce81",
+      "sha256": "5dcf9a8c4db780eb08e968a470d0d0521db2e5948aa89281dc797acc84ee3fa2",
+      "size": 8251,
       "minApp": "1.0.0",
       "permissions": [
         "network.domain.request",
@@ -105,8 +105,8 @@
         "credentials.inject.token"
       ],
       "risk": "medium",
-      "changelog": "首个官方签名版：仓库搜索、代码文件读取、Issues、Release 版本查看与需确认的 Issue 创建。",
-      "publishedAt": "2026-12-29T11:57:52.802Z"
+      "changelog": "升级至 1.0.1：新增 gh_list_commits 查看仓库最近提交记录工具；写操作仍需 Token 与当次确认。",
+      "publishedAt": "2026-12-29T13:34:11.351Z"
     }
   ]
 }
