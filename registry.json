@@ -1,44 +1,112 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T15:30:52Z",
+  "generatedAt": "2026-12-29T11:57:52.802Z",
   "plugins": [
     {
-      "id": "atuo.local-text-tools",
+      "id": "atuo.deep-research",
       "version": "1.0.0",
-      "title": "本地文本工具",
-      "summary": "字符统计、空白清理、HTTPS 链接提取、CSV 转 Markdown、行去重排序，全部本地确定性计算零联网。",
-      "author": "xufanyuzhao",
+      "title": "深度研究",
+      "summary": "多轮公开网页检索、正文实读、来源整理与真实引用报告导出；基础单智能体研究免费独立使用，不依赖 VIP。",
+      "author": "Atuo Official",
       "license": "MIT",
-      "sourceUrl": "https://github.com/xufanyuzhao/atuo-plugin-registry",
-      "downloadUrl": "https://raw.githubusercontent.com/xufanyuzhao/atuo-plugin-registry/3e05e02cfc4b3aa27eaad680975108cedb0ea894/packages/atuo.local-text-tools/1.0.0/package.zip",
-      "sha256": "b702fa274d0e3abd4ba7243d9df94447d81a0848afaaa413cc1543b7c13f0b0b",
-      "size": 6548,
+      "sourceUrl": "https://github.com/xufanyuzhao/atuo-plugin-registry/tree/e7b622b3dea7c2e6d07a0456773c08a8cfdfce81/packages/atuo.deep-research/1.0.0",
+      "downloadUrl": "https://api.github.com/repos/xufanyuzhao/atuo-plugin-registry/contents/packages/atuo.deep-research/1.0.0/package.atplugin.b64?ref=e7b622b3dea7c2e6d07a0456773c08a8cfdfce81",
+      "sha256": "ee68d7469e26209adbacfcbd8499861d76c336488dbab2a847c20d926ec880c8",
+      "size": 3550,
       "minApp": "1.0.0",
       "permissions": [
-        "text.local.compute"
+        "web.search.and.read",
+        "storage.private.kv",
+        "files.export.center"
       ],
       "risk": "low",
-      "changelog": "首个声明式 v1 版本：5 个纯本地文本白名单动作，零网络请求。",
-      "publishedAt": "2026-12-26T15:30:52Z"
+      "changelog": "首个官方签名版：多轮公开搜索、正文实读、真实来源引用报告与 Markdown 导出。",
+      "publishedAt": "2026-12-29T11:57:52.802Z"
     },
     {
-      "id": "atuo.public-web-reader",
+      "id": "atuo.knowledge-base",
       "version": "1.0.0",
-      "title": "公开网页读取",
-      "summary": "对用户指定的公开 HTTPS 网页发起限时 GET，限制重定向、响应大小与 MIME，单独展示实际请求域名。",
-      "author": "xufanyuzhao",
+      "title": "个人知识库",
+      "summary": "将用户主动提供的笔记、网页正文、文本文件和聊天摘录按知识库隔离持久化并检索，回答带来源，删除后索引同步失效。",
+      "author": "Atuo Official",
       "license": "MIT",
-      "sourceUrl": "https://github.com/xufanyuzhao/atuo-plugin-registry",
-      "downloadUrl": "https://raw.githubusercontent.com/xufanyuzhao/atuo-plugin-registry/3e05e02cfc4b3aa27eaad680975108cedb0ea894/packages/atuo.public-web-reader/1.0.0/package.zip",
-      "sha256": "802dcc16b2432b0afd65865a621acc44eaa08e3017f8e515f316aecab6583df3",
-      "size": 2367,
+      "sourceUrl": "https://github.com/xufanyuzhao/atuo-plugin-registry/tree/e7b622b3dea7c2e6d07a0456773c08a8cfdfce81/packages/atuo.knowledge-base/1.0.0",
+      "downloadUrl": "https://api.github.com/repos/xufanyuzhao/atuo-plugin-registry/contents/packages/atuo.knowledge-base/1.0.0/package.atplugin.b64?ref=e7b622b3dea7c2e6d07a0456773c08a8cfdfce81",
+      "sha256": "d9e6a3f18c68af5ffc7b909a992df3f3066a8f0356e79292aa189f0341a28a18",
+      "size": 7088,
       "minApp": "1.0.0",
       "permissions": [
-        "network.https.get"
+        "storage.private.kv",
+        "web.search.and.read",
+        "files.user_selected.read"
+      ],
+      "risk": "low",
+      "changelog": "首个官方签名版：笔记/网页/文本文件/聊天摘录隔离入库、带来源检索与删除索引失效。",
+      "publishedAt": "2026-12-29T11:57:52.802Z"
+    },
+    {
+      "id": "atuo.web-monitor",
+      "version": "1.0.0",
+      "title": "网页更新监控",
+      "summary": "监控学校通知、游戏公告、博客或 GitHub Release 页面，复用阿妥现有自动任务与 WorkScheduler 后台调度检测正文变化并通知。",
+      "author": "Atuo Official",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/xufanyuzhao/atuo-plugin-registry/tree/e7b622b3dea7c2e6d07a0456773c08a8cfdfce81/packages/atuo.web-monitor/1.0.0",
+      "downloadUrl": "https://api.github.com/repos/xufanyuzhao/atuo-plugin-registry/contents/packages/atuo.web-monitor/1.0.0/package.atplugin.b64?ref=e7b622b3dea7c2e6d07a0456773c08a8cfdfce81",
+      "sha256": "aed03a1abdd56fd40aee54112963c790103f37afbdc71df443355d7404ce1f23",
+      "size": 6372,
+      "minApp": "1.0.0",
+      "permissions": [
+        "schedule.automation.use",
+        "storage.private.kv",
+        "web.search.and.read",
+        "model.prompt.optional"
+      ],
+      "risk": "low",
+      "changelog": "首个官方签名版：接入现有自动任务与 WorkScheduler 后台调度，正文规范化去时间戳误报与差异通知。",
+      "publishedAt": "2026-12-29T11:57:52.802Z"
+    },
+    {
+      "id": "atuo.mcp-connector",
+      "version": "1.0.0",
+      "title": "MCP 连接器",
+      "summary": "连接兼容的远程 HTTPS MCP 服务，真实完成握手、tools/list 工具发现与 tools/call 调用，并把远程工具动态注册进阿妥 ToolGateway。",
+      "author": "Atuo Official",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/xufanyuzhao/atuo-plugin-registry/tree/e7b622b3dea7c2e6d07a0456773c08a8cfdfce81/packages/atuo.mcp-connector/1.0.0",
+      "downloadUrl": "https://api.github.com/repos/xufanyuzhao/atuo-plugin-registry/contents/packages/atuo.mcp-connector/1.0.0/package.atplugin.b64?ref=e7b622b3dea7c2e6d07a0456773c08a8cfdfce81",
+      "sha256": "15a37cd79dc59f83715a0d4294eb8b74efd4de18edf5c12b4c8939373da55416",
+      "size": 7474,
+      "minApp": "1.0.0",
+      "permissions": [
+        "network.domain.request",
+        "storage.private.kv",
+        "credentials.inject.token"
       ],
       "risk": "medium",
-      "changelog": "首个声明式 v1 版本：公开 HTTPS 网页限时读取，逐跳校验重定向与公网地址，不是联网搜索。",
-      "publishedAt": "2026-12-26T15:30:52Z"
+      "changelog": "首个官方签名版：远程 HTTPS MCP 握手、工具发现、动态 ToolGateway 注册与 tools/call 调用。",
+      "publishedAt": "2026-12-29T11:57:52.802Z"
+    },
+    {
+      "id": "atuo.github-connector",
+      "version": "1.0.0",
+      "title": "GitHub 连接器",
+      "summary": "搜索与读取 GitHub 公开仓库、代码、Issue 与 Release，配合创造模式分析项目；私有仓库用用户自己的 Token，写操作必须当次确认。",
+      "author": "Atuo Official",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/xufanyuzhao/atuo-plugin-registry/tree/e7b622b3dea7c2e6d07a0456773c08a8cfdfce81/packages/atuo.github-connector/1.0.0",
+      "downloadUrl": "https://api.github.com/repos/xufanyuzhao/atuo-plugin-registry/contents/packages/atuo.github-connector/1.0.0/package.atplugin.b64?ref=e7b622b3dea7c2e6d07a0456773c08a8cfdfce81",
+      "sha256": "068762778e2fe595007a2bc17f6647addc7297658a75ef654c245678139874af",
+      "size": 7279,
+      "minApp": "1.0.0",
+      "permissions": [
+        "network.domain.request",
+        "storage.private.kv",
+        "credentials.inject.token"
+      ],
+      "risk": "medium",
+      "changelog": "首个官方签名版：仓库搜索、代码文件读取、Issues、Release 版本查看与需确认的 Issue 创建。",
+      "publishedAt": "2026-12-29T11:57:52.802Z"
     }
   ]
 }
